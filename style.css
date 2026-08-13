@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #f2f2f2;
+}
+.navver{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1A1A2E;
+    padding: 15px 30px;
+    color: white;
+}
+.navver .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+.navver .logo .forge{
+    color: #FF6B35;
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+}
+.menu{
+    display: flex;
+    gap: 10px;
+}
+.navver button{
+    color: white;
+    background-color: #FF6B35;
+    border: none;
+    padding: 5px 12px;
+}
+.banner{
+    background-image:linear-gradient(rgba(20,15,12,0.69)), url("./banner.jpg");
+    height: 40vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.banner h1{
+    padding-bottom: 6px;
+}
+.services{
+    text-align: center;
+}
+.section-container{
+    margin-top: 125px;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.card{
+    width: 30%;
+    background-color: #f2f2f2;
+    border-radius: 12px;
+}
+.card img{
+    width: 100%;
+    height: 220px;
+    border-radius: 12px 12px 0 0;
+}
+.card h1, .card p, .card button{
+    margin: 12px 0px 12px 12px;
+}
+.card button{
+    background-color: #FF6B35;
+    color: white;
+    padding: 6px 12px;
+}
+footer{
+    background-color: #1A1A2E;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px 0;
+}
+.footer-head{
+    font-size: 18px;
+    color: white;
+    margin-bottom: 12px;
+}
+footer div a{
+    text-decoration: none;
+    color: #CCCC;
+}
+footer div p{
+    color: #CCCC;
+}
+.links{
+    flex-direction: column;
+    display: flex;
+
+}
+#popupbox{
+    text-align: center;
+    background-color: #FF6B35;
+    color: white;
+    padding: 12px 0;
+    display: none;
+}
